@@ -1,0 +1,1 @@
+Esto sirve como segunda página para probar cómo van las wikis.
